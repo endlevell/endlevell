@@ -1,6 +1,6 @@
 {
- "key": "99200385",
- "stars": 55,
+ "key": "2b2f9c27",
+ "stars": 56,
  "contributions": 326,
  "repos": 23,
  "followers": 25,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -155,7 +159,7 @@
    "url": "https://github.com/endlevell/monowm",
    "text": "A lightweight Wayland compositor with dwindle tiling and infinite canvas workspaces.",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "C",
    "topics": []
   },
@@ -193,7 +197,7 @@
    "url": "https://github.com/endlevell/monowm",
    "text": "A lightweight Wayland compositor with dwindle tiling and infinite canvas workspaces.",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "C",
    "topics": []
   },
