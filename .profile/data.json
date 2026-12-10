@@ -1,13 +1,17 @@
 {
- "key": "672efc68",
+ "key": "2ab80e75",
  "stars": 56,
- "contributions": 326,
- "repos": 23,
+ "contributions": 340,
+ "repos": 24,
  "followers": 25,
  "languages": [
   [
    "QML",
-   1344422
+   2156728
+  ],
+  [
+   "Rust",
+   867293
   ],
   [
    "TypeScript",
@@ -22,16 +26,12 @@
    378923
   ],
   [
-   "Rust",
-   348636
+   "Python",
+   229581
   ],
   [
    "Astro",
    58141
-  ],
-  [
-   "Lua",
-   20249
   ]
  ],
  "days": [
@@ -128,15 +128,19 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 7
  },
  "pins": [
@@ -311,6 +315,15 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "sonnet",
+   "url": "https://github.com/endlevell/sonnet",
+   "text": "A lightweight Hyprland desktop shell built around a fluid Dynamic Island. Powered by Rust and QuickShell, with wallpaper-driven colors, an app launcher, control center, dock, and desktop widgets.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
    "topics": []
   },
   {
