@@ -1,5 +1,5 @@
 {
- "key": "19d59ee3",
+ "key": "efe121c4",
  "stars": 56,
  "contributions": 352,
  "repos": 24,
@@ -145,7 +145,7 @@
    "url": "https://github.com/swiftforyou/SwiftLauncher",
    "text": "Modern, fast Minecraft launcher built with Rust and Iced.",
    "fork": false,
-   "stars": 29,
+   "stars": 28,
    "language": "Rust",
    "topics": []
   },
