@@ -1,6 +1,6 @@
 {
- "key": "e3b7c0e0",
- "stars": 57,
+ "key": "debed8a1",
+ "stars": 56,
  "contributions": 357,
  "repos": 24,
  "followers": 25,
@@ -181,7 +181,7 @@
    "url": "https://github.com/endlevell/quickfetch",
    "text": "A small, fast Linux system-information utility written in C.",
    "fork": false,
-   "stars": 3,
+   "stars": 2,
    "language": "C",
    "topics": []
   }
@@ -224,15 +224,6 @@
    "topics": []
   },
   {
-   "name": "quickfetch",
-   "url": "https://github.com/endlevell/quickfetch",
-   "text": "A small, fast Linux system-information utility written in C.",
-   "fork": false,
-   "stars": 3,
-   "language": "C",
-   "topics": []
-  },
-  {
    "name": "Wave",
    "url": "https://github.com/endlevell/Wave",
    "text": "A blazingly fast, Rust-powered color palette generator that turns your wallpaper into a system-wide visual identity.",
@@ -248,6 +239,15 @@
    "fork": false,
    "stars": 3,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "quickfetch",
+   "url": "https://github.com/endlevell/quickfetch",
+   "text": "A small, fast Linux system-information utility written in C.",
+   "fork": false,
+   "stars": 2,
+   "language": "C",
    "topics": []
   },
   {
