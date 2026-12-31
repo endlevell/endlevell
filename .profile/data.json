@@ -1,5 +1,5 @@
 {
- "key": "debed8a1",
+ "key": "1abe38e2",
  "stars": 56,
  "contributions": 357,
  "repos": 24,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
